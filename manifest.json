@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Image Downloader (ছবি ডাউনলোডার)",
+  "version": "1.0",
+  "description": "যেকোনো ওয়েব পেজের সব ছবি এক ক্লিকে স্বয়ংক্রিয়ভাবে ডাউনলোড করুন।",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ছবি ডাউনলোড করুন"
+  }
+}

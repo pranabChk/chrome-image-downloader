@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 250px;
+      padding: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      background-color: #f9f9f9;
+      margin: 0;
+    }
+    h3 {
+      color: #333;
+      margin-top: 0;
+      font-size: 18px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      width: 100%;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #status {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h3>ছবি ডাউনলোডার</h3>
+  <button id="downloadBtn">সব ছবি ডাউনলোড করুন</button>
+  <div id="status"></div>
+  
+  <!-- ক্রোম এক্সটেনশনে ইনলাইন স্ক্রিপ্ট কাজ করে না, তাই আলাদা JS ফাইল যুক্ত করতে হবে -->
+  <script src="popup.js"></script>
+</body>
+</html>
